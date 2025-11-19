@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: test-containers-demo
+  docker:
+    compose:
+      enabled: true
+      file: docker-compose.yml
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: appuser
+    password: apppass
